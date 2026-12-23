@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+epydemix>=1.6
+jupyter
