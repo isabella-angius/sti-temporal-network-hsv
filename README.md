@@ -18,7 +18,7 @@ It replicates the main results of **Rocha, Liljeros & Holme (2011)**, *Simulated
 - **Replication:** with the real timing 62% of people are infected after 800 days (SI, ρ = 1) vs 53% when time stamps are shuffled and 78% when partners are rewired; epidemic threshold ρ* ≈ 0.175 (paper: 0.19 ± 0.01) vs ⟨k⟩/⟨k²⟩ ≈ 0.047 on the static network.
 - **HSV extension:** with the same average infectiousness, intermittent (HSV-like) infection spreads more than a continuous one when infection starts with a shedding (primary) episode: being infectious right after infection matters most on a bursty temporal network.
 - **Interventions:** protecting 1% of people chosen from the previous year's data reduces the outbreak by 58%, 5% chosen by acquaintance by 84%, 10% at random by 33%.
-- **Compartmental models:** a homogeneous model predicts ≈1% infected instead of 62%; activity classes recover the final size but not the speed.
+- **Compartmental models:** a homogeneous model predicts 1.7% infected instead of 62%; activity classes recover the final size but not the speed.
 
 ## Run
 ```bash
